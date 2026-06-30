@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:15.1
+    container_name: pokedex-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+    ports:
+      - "5432:5432"
